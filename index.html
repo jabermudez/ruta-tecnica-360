@@ -1,0 +1,387 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Manual interactivo para recepción, diagnóstico, trazabilidad y entrega de equipos de cómputo.">
+  <meta name="theme-color" content="#071a2b">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Ruta Técnica | Recepción de equipos">
+  <meta property="og:description" content="Manual interactivo para recibir, diagnosticar y entregar equipos con trazabilidad.">
+  <meta property="og:image" content="assets/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Ruta Técnica | Recepción de equipos">
+  <meta name="twitter:description" content="Recepción de equipos sin puntos ciegos.">
+  <meta name="twitter:image" content="assets/og.png">
+  <title>Ruta Técnica | Recepción de equipos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="site-header">
+    <a class="brand" href="#inicio" aria-label="Ruta Técnica, inicio">
+      <span class="brand-mark">RT</span>
+      <span><strong>Ruta Técnica 360</strong><small>Del ingreso al cierre verificado</small></span>
+    </a>
+    <button class="menu-button" type="button" aria-expanded="false" aria-controls="main-nav">Menú</button>
+    <nav id="main-nav" aria-label="Navegación principal">
+      <a href="#flujo">Flujo</a>
+      <a href="#protocolo">Proceso detallado</a>
+      <a href="#recepcion">Checklist</a>
+      <a href="#prioridad">Prioridad</a>
+      <a href="#manual">Manual</a>
+      <a href="#reto">Juego</a>
+      <a class="nav-cta" href="#orden-tecnica">Orden técnica</a>
+    </nav>
+  </header>
+
+  <main id="contenido">
+    <section class="hero" id="inicio">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> Manual operativo ampliado · Taller de mantenimiento</p>
+        <h1>Un proceso técnico que se puede <em>explicar y demostrar.</em></h1>
+        <p class="hero-lead">Aprenda qué debe hacer recepción, qué debe documentar el técnico y cómo verifica el taller antes de entregar un equipo de cómputo.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#recepcion">Iniciar recepción <span aria-hidden="true">→</span></a>
+          <a class="button secondary" href="assets/Orden_Servicio_Taller_360_v2.pdf" download>Descargar expediente 360 actualizado</a>
+        </div>
+      </div>
+      <div class="hero-visual" aria-label="Resumen del proceso">
+        <div class="signal-card">
+          <div class="signal-top"><span class="live-dot"></span> Ticket activo <strong>TS-001</strong></div>
+          <div class="device-card">
+            <span class="device-icon" aria-hidden="true">▱</span>
+            <div><small>Equipo identificado</small><strong>Portátil · S/N verificado</strong></div>
+            <span class="status-pill">Recibido</span>
+          </div>
+          <div class="mini-flow" aria-hidden="true">
+            <span class="done">01</span><i></i><span class="active">02</span><i></i><span>03</span><i></i><span>04</span>
+          </div>
+          <div class="signal-grid">
+            <div><small>Prioridad</small><strong class="p3">P3 · Media</strong></div>
+            <div><small>Próximo paso</small><strong>Diagnóstico</strong></div>
+            <div><small>Evidencia</small><strong>7 registros</strong></div>
+            <div><small>Responsable</small><strong>Soporte N1</strong></div>
+          </div>
+        </div>
+        <div class="floating-note"><span>✓</span><div><strong>Inventario validado</strong><small>Accesorios etiquetados</small></div></div>
+      </div>
+    </section>
+
+    <section class="section protocol-section" id="protocolo">
+      <div class="section-heading">
+        <div><p class="kicker">Guía paso a paso</p><h2>Qué sucede desde la recepción hasta la verificación</h2></div>
+        <p>Cada etapa responde cinco preguntas: para qué se realiza, quién es responsable, qué debe hacer, qué evidencia debe conservar y qué condición permite avanzar.</p>
+      </div>
+      <div class="protocol-layout">
+        <aside class="protocol-index" aria-label="Índice del proceso">
+          <p>Ruta del servicio</p>
+          <a href="#etapa-1"><span>01</span> Recepción</a>
+          <a href="#etapa-2"><span>02</span> Identificación</a>
+          <a href="#etapa-3"><span>03</span> Inspección</a>
+          <a href="#etapa-4"><span>04</span> Clasificación</a>
+          <a href="#etapa-5"><span>05</span> Diagnóstico</a>
+          <a href="#etapa-6"><span>06</span> Autorización</a>
+          <a href="#etapa-7"><span>07</span> Intervención</a>
+          <a href="#etapa-8"><span>08</span> Verificación</a>
+          <a href="#etapa-9"><span>09</span> Entrega</a>
+          <a href="#etapa-10"><span>10</span> Cierre</a>
+        </aside>
+        <div class="protocol-steps">
+          <article class="protocol-step" id="etapa-1">
+            <header><span>01</span><div><p>Responsable: recepción / soporte N1</p><h3>Escuchar y abrir la orden</h3></div><b>Estado: Recibido</b></header>
+            <div class="protocol-body"><div><strong>Propósito</strong><p>Convertir la solicitud verbal en un registro único, comprensible y rastreable.</p></div><div><strong>Acciones</strong><p>Confirmar identidad y contacto; registrar el síntoma con las palabras del cliente; preguntar cuándo comenzó, con qué frecuencia ocurre, qué cambió y qué intentos se realizaron.</p></div><div><strong>Evidencia mínima</strong><p>Número de orden, fecha y hora, datos de contacto, canal autorizado y descripción del motivo de consulta.</p></div><div class="gate"><strong>Control para avanzar</strong><p>No ingrese un equipo si no puede relacionarlo con una persona responsable y un ticket único.</p></div></div>
+          </article>
+          <article class="protocol-step" id="etapa-2">
+            <header><span>02</span><div><p>Responsable: recepción</p><h3>Identificar equipo y accesorios</h3></div><b>Estado: Identificado</b></header>
+            <div class="protocol-body"><div><strong>Propósito</strong><p>Evitar intercambios de equipos idénticos y pérdidas de accesorios.</p></div><div><strong>Acciones</strong><p>Registrar tipo, marca, modelo, número de serie y activo; fotografiar la etiqueta; inventariar cargador, batería, estuche, adaptadores y dispositivos externos con cantidad, marca, serial y estado.</p></div><div><strong>Evidencia mínima</strong><p>Foto del serial, lista firmada de accesorios y etiqueta de custodia con el número de orden.</p></div><div class="gate"><strong>Control para avanzar</strong><p>Equipo y cada accesorio deben portar o estar vinculados a la misma identificación.</p></div></div>
+          </article>
+          <article class="protocol-step" id="etapa-3">
+            <header><span>03</span><div><p>Responsable: recepción con el cliente</p><h3>Inspeccionar y probar el ingreso</h3></div><b>Estado: Evidenciado</b></header>
+            <div class="protocol-body"><div><strong>Propósito</strong><p>Dejar constancia del estado previo y detectar riesgos antes de energizar o trasladar.</p></div><div><strong>Acciones</strong><p>Revisar chasis, pantalla, bisagras, teclado, puertos, sellos, tornillos, batería y humedad. Probar encendido y video si es seguro. Fotografiar daños con plano general y detalle.</p></div><div><strong>Alerta de seguridad</strong><p>No energice equipos mojados, con olor a quemado, batería deformada, cable expuesto o daño eléctrico visible. Aísle, señalice y escale.</p></div><div class="gate"><strong>Control para avanzar</strong><p>Todo daño visible y toda prueba no realizada deben quedar expresamente registrados.</p></div></div>
+          </article>
+          <article class="protocol-step" id="etapa-4">
+            <header><span>04</span><div><p>Responsable: recepción / coordinador</p><h3>Clasificar y comprometer tiempos</h3></div><b>Estado: Asignado</b></header>
+            <div class="protocol-body"><div><strong>Propósito</strong><p>Ordenar el trabajo según impacto real, urgencia y capacidad del taller.</p></div><div><strong>Acciones</strong><p>Distinguir incidente, requerimiento, preventivo o garantía; asignar P1-P4; comunicar plazo de respuesta y fecha estimada de diagnóstico, no una promesa anticipada de reparación.</p></div><div><strong>Evidencia mínima</strong><p>Prioridad justificada, responsable asignado, ubicación de custodia y fecha comprometida para el primer informe.</p></div><div class="gate"><strong>Control para avanzar</strong><p>Los P1 y riesgos de seguridad se notifican de inmediato; los demás ingresan a la cola visible.</p></div></div>
+          </article>
+          <article class="protocol-step" id="etapa-5">
+            <header><span>05</span><div><p>Responsable: técnico asignado</p><h3>Reproducir, medir y diagnosticar</h3></div><b>Estado: Diagnóstico</b></header>
+            <div class="protocol-body"><div><strong>Propósito</strong><p>Determinar la causa raíz mediante pruebas repetibles, sin confundir el síntoma con la solución.</p></div><div><strong>Acciones</strong><p>Verificar la configuración inicial; diseñar pruebas de energía, video, RAM, SMART, temperatura, estabilidad, sistema, controladores y red según el caso; registrar herramienta, valor y criterio.</p></div><div><strong>Resultado esperado</strong><p>Informe que conecte síntoma, evidencia, hallazgo, causa raíz, riesgos, solución principal y alternativa.</p></div><div class="gate"><strong>Control para avanzar</strong><p>No proponga cambiar piezas solo por sospecha: sustente la decisión con resultados o explique la limitación diagnóstica.</p></div></div>
+          </article>
+          <article class="protocol-step" id="etapa-6">
+            <header><span>06</span><div><p>Responsable: técnico + atención al cliente</p><h3>Cotizar y obtener autorización</h3></div><b>Estado: Espera de decisión</b></header>
+            <div class="protocol-body"><div><strong>Propósito</strong><p>Asegurar que el cliente comprenda qué se hará, cuánto cuesta, cuánto tarda y qué riesgos conserva.</p></div><div><strong>Acciones</strong><p>Detallar mano de obra, repuestos, cantidades, referencias, garantía, impuestos, vigencia y fechas estimadas. Explicar alternativas y solicitar autorización específica para formateo, migración o disposición de componentes.</p></div><div><strong>Evidencia mínima</strong><p>Fecha, hora, canal, persona, decisión, alcance aprobado y soporte escrito o firmado.</p></div><div class="gate"><strong>Control para avanzar</strong><p>Sin aprobación verificable no se compran repuestos ni se interviene fuera del diagnóstico.</p></div></div>
+          </article>
+          <article class="protocol-step" id="etapa-7">
+            <header><span>07</span><div><p>Responsable: técnico ejecutor</p><h3>Intervenir con trazabilidad</h3></div><b>Estado: En reparación</b></header>
+            <div class="protocol-body"><div><strong>Propósito</strong><p>Ejecutar únicamente el alcance autorizado y poder reconstruir cada acción.</p></div><div><strong>Acciones</strong><p>Aplicar control ESD, validar respaldo y desenergización; registrar fecha, acción, resultado y técnico; identificar seriales de piezas instaladas o retiradas; documentar acciones sobre datos y software.</p></div><div><strong>Cambio de alcance</strong><p>Detenga el trabajo ante un hallazgo nuevo que modifique costo, riesgo o tiempo. Cotice y obtenga una nueva autorización.</p></div><div class="gate"><strong>Control para avanzar</strong><p>La bitácora debe coincidir con los repuestos usados, la autorización y las evidencias adjuntas.</p></div></div>
+          </article>
+          <article class="protocol-step" id="etapa-8">
+            <header><span>08</span><div><p>Responsable: verificador de Aseguramiento de Calidad (QA)</p><h3>Verificar de forma independiente</h3></div><b>Estado: Control de calidad</b></header>
+            <div class="protocol-body"><div><strong>Propósito</strong><p>Confirmar que el síntoma desapareció, que no se introdujeron fallas y que el equipo es seguro para entregar.</p></div><div><strong>Acciones</strong><p>Repetir el escenario original; comprobar energía, batería, video, audio, RAM, almacenamiento, temperaturas, red, puertos, sistema, actualizaciones, armado y limpieza; ejecutar estabilidad durante un tiempo definido.</p></div><div><strong>Decisión</strong><p>Aprobar, devolver a retrabajo o aprobar con limitación documentada. El técnico no debe autoaprobar trabajos de alto impacto cuando exista otro verificador.</p></div><div class="gate"><strong>Control para avanzar</strong><p>Todos los criterios críticos deben quedar aprobados o expresamente aceptados como limitación.</p></div></div>
+          </article>
+          <article class="protocol-step" id="etapa-9">
+            <header><span>09</span><div><p>Responsable: recepción / técnico</p><h3>Demostrar, recomendar y entregar</h3></div><b>Estado: Listo para entrega</b></header>
+            <div class="protocol-body"><div><strong>Propósito</strong><p>Entregar el resultado de forma comprensible y comprobar que todo lo recibido regresa al cliente.</p></div><div><strong>Acciones</strong><p>Verificar identidad de quien retira; demostrar encendido y función intervenida; devolver accesorios y piezas acordadas; explicar garantía, cuidados, limitaciones y mantenimiento próximo.</p></div><div><strong>Evidencia mínima</strong><p>Fecha y hora, valor final, comprobante, lista de elementos entregados y firmas de salida.</p></div><div class="gate"><strong>Control para avanzar</strong><p>No entregue sin comparar físicamente el inventario de entrada y salida.</p></div></div>
+          </article>
+          <article class="protocol-step" id="etapa-10">
+            <header><span>10</span><div><p>Responsable: administración / coordinador</p><h3>Cerrar y conservar el expediente</h3></div><b>Estado: Cerrado</b></header>
+            <div class="protocol-body"><div><strong>Propósito</strong><p>Finalizar el ciclo con información completa para garantía, auditoría, aprendizaje y servicio futuro.</p></div><div><strong>Acciones</strong><p>Confirmar facturación y pago; archivar fotografías, pruebas y autorizaciones; retirar credenciales temporales; actualizar historial del activo; cerrar el ticket y medir tiempos.</p></div><div><strong>Aprendizaje</strong><p>Registre fallas repetitivas, repuestos frecuentes, reprocesos y causas de incumplimiento para mejorar el taller.</p></div><div class="gate"><strong>Control final</strong><p>Un ticket cerrado debe contar la historia completa sin depender de la memoria del técnico.</p></div></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="metrics" aria-label="Principios esenciales">
+      <div><strong>01</strong><span>Identidad única</span><small>Equipo, cliente y accesorios vinculados al mismo ticket.</small></div>
+      <div><strong>02</strong><span>Autorización verificable</span><small>Sin aprobación no hay compras ni cambios de alcance.</small></div>
+      <div><strong>03</strong><span>Evidencia continua</span><small>Fotos, pruebas, fechas y responsables en cada transición.</small></div>
+      <div><strong>04</strong><span>Cierre comprobado</span><small>Aseguramiento de Calidad (QA), entrega de accesorios y conformidad documentada.</small></div>
+    </section>
+
+    <section class="section learning-intro" id="importancia">
+      <div class="intro-layout">
+        <div class="intro-heading">
+          <p class="kicker">Punto de partida</p>
+          <h2>¿Por qué la recepción y el flujo de servicio son tan importantes como la reparación?</h2>
+          <p class="intro-lead">La calidad técnica no comienza cuando se abre el equipo. Comienza en el momento en que el taller escucha, identifica, observa y deja evidencia.</p>
+        </div>
+        <div class="intro-content">
+          <p>En el entorno profesional de las Tecnologías de la Información (TI), reparar una falla de hardware o software es solo un paso dentro de una cadena organizada de valor. Más del 40% de las pérdidas económicas, reclamos legales e insatisfacciones de los clientes no ocurren por un fallo en el soldador o en el destornillador, sino por desorganización en la recepción, falta de seguimiento al ticket o mal manejo en la entrega del equipo.</p>
+          <p>Cuando un equipo entra al taller, inicia un proceso riguroso que protege tanto al cliente como al técnico. Un registro deficiente genera el “efecto bola de nieve”: pérdida de componentes, reclamos por daños preexistentes, retrasos en repuestos o entrega de equipos no verificados.</p>
+          <div class="snowball-example">
+            <span>Ejemplo del efecto bola de nieve</span>
+            <ol>
+              <li>No se registra que el cargador no fue entregado.</li>
+              <li>El técnico no puede ejecutar una prueba completa de carga.</li>
+              <li>El diagnóstico se retrasa y el cliente asegura haber entregado el accesorio.</li>
+              <li>El taller asume un costo, pierde tiempo y deteriora la confianza.</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+      <div class="value-chain" aria-label="Cadena de valor del servicio">
+        <div><span>1</span><strong>Recibir</strong><small>Escuchar y registrar</small></div>
+        <i>→</i><div><span>2</span><strong>Evidenciar</strong><small>Identificar e inspeccionar</small></div>
+        <i>→</i><div><span>3</span><strong>Diagnosticar</strong><small>Probar y concluir</small></div>
+        <i>→</i><div><span>4</span><strong>Autorizar</strong><small>Cotizar y acordar</small></div>
+        <i>→</i><div><span>5</span><strong>Intervenir</strong><small>Ejecutar y registrar</small></div>
+        <i>→</i><div><span>6</span><strong>Verificar</strong><small>Comprobar y entregar</small></div>
+      </div>
+    </section>
+
+    <section class="section flow-section" id="flujo">
+      <div class="section-heading">
+        <div><p class="kicker">Ciclo de vida</p><h2>Del mostrador al cierre, sin saltos</h2></div>
+        <p>El ticket es la historia verificable del servicio. Cada cambio de estado debe dejar una acción, una fecha y un responsable.</p>
+      </div>
+      <div class="flow-track" role="list">
+        <article class="flow-step" role="listitem"><span>01</span><i class="step-icon">↳</i><h3>Recibir</h3><p>Identificar al cliente, escuchar el síntoma y abrir el ticket.</p><strong>Estado: Recibido</strong></article>
+        <article class="flow-step" role="listitem"><span>02</span><i class="step-icon">◎</i><h3>Inspeccionar</h3><p>Probar encendido, fotografiar daños e inventariar accesorios.</p><strong>Estado: Validado</strong></article>
+        <article class="flow-step" role="listitem"><span>03</span><i class="step-icon">⌁</i><h3>Clasificar</h3><p>Distinguir incidente o requerimiento y asignar prioridad real.</p><strong>Estado: Asignado</strong></article>
+        <article class="flow-step" role="listitem"><span>04</span><i class="step-icon">⌕</i><h3>Diagnosticar</h3><p>Ejecutar pruebas, hallar la causa raíz y estimar el trabajo.</p><strong>Estado: Diagnóstico</strong></article>
+        <article class="flow-step" role="listitem"><span>05</span><i class="step-icon">◇</i><h3>Autorizar</h3><p>Cotizar y conservar evidencia de la decisión del cliente.</p><strong>Estado: En espera</strong></article>
+        <article class="flow-step" role="listitem"><span>06</span><i class="step-icon">⚙</i><h3>Intervenir</h3><p>Trabajar dentro del alcance y registrar cambios y repuestos.</p><strong>Estado: Reparación</strong></article>
+        <article class="flow-step" role="listitem"><span>07</span><i class="step-icon">✓</i><h3>Verificar</h3><p>Aplicar pruebas de calidad, estabilidad, seguridad y limpieza.</p><strong>Estado: Listo</strong></article>
+        <article class="flow-step" role="listitem"><span>08</span><i class="step-icon">↗</i><h3>Entregar</h3><p>Demostrar el resultado, devolver accesorios y firmar cierre.</p><strong>Estado: Cerrado</strong></article>
+      </div>
+    </section>
+
+    <section class="section checklist-section" id="recepcion">
+      <div class="section-heading light">
+        <div><p class="kicker">Puesto de recepción</p><h2>Checklist de ingreso</h2></div>
+        <p>Marque cada control frente al cliente. El progreso queda guardado únicamente en este dispositivo.</p>
+      </div>
+      <div class="checklist-layout">
+        <div class="progress-panel">
+          <div class="progress-ring" style="--progress:0"><span><strong id="progress-number">0%</strong><small>completo</small></span></div>
+          <div><h3 id="progress-title">Listo para comenzar</h3><p id="progress-copy">Complete los controles antes de trasladar el equipo al taller.</p></div>
+          <button type="button" class="text-button" id="reset-checklist">Reiniciar checklist</button>
+        </div>
+        <div class="checklist" id="reception-checklist">
+          <label><input type="checkbox" data-check="cliente"><span><b>1</b><strong>Validar identidad y contacto</strong><small>Nombre o razón social, documento, teléfono, correo y canal preferido.</small></span></label>
+          <label><input type="checkbox" data-check="equipo"><span><b>2</b><strong>Identificar el equipo</strong><small>Tipo, marca, modelo, número de serie, activo y garantía.</small></span></label>
+          <label><input type="checkbox" data-check="encendido"><span><b>3</b><strong>Realizar prueba de ingreso</strong><small>Registrar si enciende, da video, presenta alertas o no puede probarse.</small></span></label>
+          <label><input type="checkbox" data-check="fisico"><span><b>4</b><strong>Documentar el estado físico</strong><small>Fotografiar chasis, pantalla, bisagras, puertos, tornillos y sellos.</small></span></label>
+          <label><input type="checkbox" data-check="accesorios"><span><b>5</b><strong>Inventariar accesorios</strong><small>Cantidad, marca, serial, estado y etiqueta con el número de ticket.</small></span></label>
+          <label><input type="checkbox" data-check="sintoma"><span><b>6</b><strong>Registrar el síntoma exacto</strong><small>Qué ocurre, desde cuándo, frecuencia, mensajes y cambios recientes.</small></span></label>
+          <label><input type="checkbox" data-check="datos"><span><b>7</b><strong>Acordar manejo de datos</strong><small>Respaldo, credenciales temporales, privacidad y acciones destructivas.</small></span></label>
+          <label><input type="checkbox" data-check="firma"><span><b>8</b><strong>Clasificar, comprometer y firmar</strong><small>Prioridad, fecha estimada de diagnóstico, condiciones y firmas.</small></span></label>
+        </div>
+      </div>
+    </section>
+
+    <section class="section priority-section" id="prioridad">
+      <div class="section-heading">
+        <div><p class="kicker">Decisión guiada</p><h2>Prioridad según impacto y urgencia</h2></div>
+        <p>No convierta toda solicitud en urgente. Seleccione la condición que mejor representa el efecto real sobre la operación.</p>
+      </div>
+      <div class="priority-tool">
+        <div class="priority-options" role="radiogroup" aria-label="Seleccione prioridad">
+          <button type="button" data-priority="p1" role="radio" aria-checked="false"><span>P1</span><div><strong>Crítica</strong><small>Operación detenida, sin alternativa viable.</small></div></button>
+          <button type="button" data-priority="p2" role="radio" aria-checked="false"><span>P2</span><div><strong>Alta</strong><small>Afectación grave con alternativa limitada.</small></div></button>
+          <button type="button" data-priority="p3" role="radio" aria-checked="true" class="selected"><span>P3</span><div><strong>Media</strong><small>Falla parcial; el usuario puede continuar.</small></div></button>
+          <button type="button" data-priority="p4" role="radio" aria-checked="false"><span>P4</span><div><strong>Baja</strong><small>Solicitud programable o preventiva.</small></div></button>
+        </div>
+        <aside class="priority-result" aria-live="polite">
+          <p>Resultado sugerido</p><div class="priority-badge p3" id="priority-badge">P3 · Media</div>
+          <dl><div><dt>Respuesta inicial</dt><dd id="response-time">Hasta 2 horas</dd></div><div><dt>Objetivo de diagnóstico</dt><dd id="solution-time">Hasta 24 horas</dd></div></dl>
+          <div class="priority-example"><span>Ejemplo</span><p id="priority-example">Puerto secundario defectuoso; el trabajo puede continuar.</p></div>
+          <small>Los tiempos son objetivos operativos y deben ajustarse a la capacidad y al acuerdo comunicado al cliente.</small>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section manual-section" id="manual">
+      <div class="section-heading">
+        <div><p class="kicker">Base de conocimiento</p><h2>Manual operativo completo</h2></div>
+        <label class="search-box"><span aria-hidden="true">⌕</span><input id="manual-search" type="search" placeholder="Buscar: datos, batería, QA..." aria-label="Buscar en el manual"></label>
+      </div>
+      <div class="manual-grid" id="manual-grid">
+        <article class="manual-card" data-search="ticket trazabilidad estados historial evidencia"><span class="card-number">01</span><h3>El ticket es la fuente oficial</h3><p>Asigne un código único desde el ingreso. Toda llamada, fotografía, prueba, cotización, aprobación, cambio de estado y entrega debe quedar asociada al mismo registro.</p><ul><li>No use conversaciones sueltas como único soporte.</li><li>Registre fecha, hora, acción y responsable.</li><li>Evite borrar el historial; corrija con una nueva nota.</li></ul></article>
+        <article class="manual-card" data-search="cliente datos contacto privacidad autorización"><span class="card-number">02</span><h3>Datos del cliente y privacidad</h3><p>Recoja solo la información necesaria para prestar y comunicar el servicio. Explique el uso de datos y restrinja el acceso a credenciales y archivos.</p><ul><li>Confirme teléfono, correo y canal autorizado.</li><li>Use claves temporales cuando sea posible.</li><li>No copie ni explore archivos sin necesidad técnica.</li></ul></article>
+        <article class="manual-card" data-search="serial marca modelo equipo identificación activo"><span class="card-number">03</span><h3>Identificación inequívoca</h3><p>Registre tipo, marca, modelo exacto, número de serie y código de activo. Compare el serial físico con BIOS o sistema cuando sea posible.</p><ul><li>Fotografíe la etiqueta de identificación.</li><li>Verifique sellos y garantía antes de abrir.</li><li>Etiquete equipo y accesorios con el ticket.</li></ul></article>
+        <article class="manual-card" data-search="inspección daños fotos chasis pantalla bisagras puertos humedad"><span class="card-number">04</span><h3>Inspección y evidencia</h3><p>Realice la revisión a la vista del cliente. Use fotos claras y observaciones objetivas; evite términos ambiguos como “normal” sin describir qué fue probado.</p><ul><li>Revise golpes, fisuras, faltantes y corrosión.</li><li>Registre olores, humedad o batería inflada.</li><li>Si no prueba encendido, explique la razón.</li></ul></article>
+        <article class="manual-card" data-search="síntoma incidente requerimiento preguntas diagnóstico"><span class="card-number">05</span><h3>Escucha y clasificación</h3><p>Escriba el síntoma en palabras del cliente y separe el síntoma de la causa. Pregunte cuándo ocurre, qué cambió, con qué frecuencia y qué se intentó.</p><ul><li>Incidente: algo dejó de funcionar.</li><li>Requerimiento: instalación o servicio planificado.</li><li>No prometa reparación antes de diagnosticar.</li></ul></article>
+        <article class="manual-card" data-search="diagnóstico pruebas ram smart temperaturas causa raíz"><span class="card-number">06</span><h3>Diagnóstico reproducible</h3><p>Diseñe pruebas según el síntoma y registre resultados, no solo conclusiones. Confirme la causa raíz antes de recomendar el cambio de un componente.</p><ul><li>Use pruebas seguras y herramientas confiables.</li><li>Compare valores antes y después.</li><li>Detenga la prueba si aumenta el riesgo.</li></ul></article>
+        <article class="manual-card" data-search="cotización aprobación costos repuestos alcance cliente"><span class="card-number">07</span><h3>Cotización y aprobación</h3><p>Informe trabajo, repuestos, cantidades, garantía, impuestos, tiempos y vigencia. Conserve una autorización verificable antes de asumir costos o intervenir.</p><ul><li>Defina qué incluye y qué no incluye.</li><li>Documente rechazos y aprobaciones parciales.</li><li>Una ampliación de alcance exige nueva aprobación.</li></ul></article>
+        <article class="manual-card" data-search="intervención reparación repuestos historial seguridad esd"><span class="card-number">08</span><h3>Intervención controlada</h3><p>Trabaje dentro del alcance autorizado, aplique protección electrostática y mantenga separadas las piezas de cada ticket.</p><ul><li>Registre seriales de repuestos instalados.</li><li>Conserve piezas retiradas según lo acordado.</li><li>Actualice el estado al terminar cada fase.</li></ul></article>
+        <article class="manual-card" data-search="qa calidad encendido temperatura disco ram red puertos"><span class="card-number">09</span><h3>Aseguramiento de Calidad (QA)</h3><p>Repita el síntoma original y pruebe funciones relacionadas. Defina criterios de aceptación y tiempo mínimo de estabilidad según el tipo de reparación.</p><ul><li>Verifique encendido, carga, video y temperaturas.</li><li>Compruebe almacenamiento, memoria RAM, red y puertos.</li><li>Registre pendientes y limitaciones conocidas.</li></ul></article>
+        <article class="manual-card" data-search="entrega cierre firma accesorios garantía recomendaciones"><span class="card-number">10</span><h3>Entrega y cierre</h3><p>Demuestre el resultado, entregue todos los accesorios, explique cuidados y garantía, y obtenga conformidad de salida.</p><ul><li>Verifique identidad de quien retira.</li><li>Entregue comprobante y copia de la orden.</li><li>Cierre solo cuando el registro esté completo.</li></ul></article>
+        <article class="manual-card warning-card" data-search="datos backup respaldo formateo contraseña privacidad"><span class="card-number">!</span><h3>Protección de información</h3><p>Una cláusula no reemplaza las buenas prácticas. Antes de acciones con riesgo de pérdida, confirme respaldo, alcance y autorización específica.</p><ul><li>Nunca garantice recuperación de datos.</li><li>No formatee por defecto.</li><li>Proteja claves, copias y medios retirados.</li></ul></article>
+        <article class="manual-card warning-card" data-search="riesgo batería inflada líquido eléctrico seguridad"><span class="card-number">!</span><h3>Criterios de detención segura</h3><p>Aísle y escale equipos con batería deformada, olor a quemado, líquido, daño eléctrico o posible contaminación. La continuidad del servicio nunca está por encima de la seguridad.</p><ul><li>No energice un equipo mojado.</li><li>No perfore ni comprima baterías.</li><li>Señalice y documente el aislamiento.</li></ul></article>
+      </div>
+      <p class="empty-search" id="empty-search" hidden>No encontramos ese término. Pruebe con “datos”, “diagnóstico”, “repuestos” o “entrega”.</p>
+    </section>
+
+    <section class="section glossary-section" id="glosario">
+      <div class="section-heading">
+        <div><p class="kicker">Hablar el mismo idioma</p><h2>Glosario técnico explicado</h2></div>
+        <p>Seleccione cada término para ver su significado, su función dentro del taller y un ejemplo sencillo.</p>
+      </div>
+      <div class="glossary-grid">
+        <details open><summary><span>OT</span><div><strong>Orden de Trabajo o Ticket</strong><small>El expediente del servicio</small></div><b>+</b></summary><p>Registro físico o digital que identifica una solicitud y conserva toda su historia: cliente, equipo, accesorios, síntoma, pruebas, autorizaciones, trabajo realizado y entrega. Es como la “cédula” del servicio. Ejemplo: <em>TS-2026-001</em>.</p></details>
+        <details><summary><span>TI</span><div><strong>Tecnologías de la Información</strong><small>Equipos, sistemas, redes y datos</small></div><b>+</b></summary><p>Conjunto de recursos utilizados para crear, procesar, almacenar, proteger y comunicar información. En un taller incluye computadores, sistemas operativos, aplicaciones, redes, servidores y medios de almacenamiento.</p></details>
+        <details><summary><span>ANS</span><div><strong>Acuerdo de Nivel de Servicio</strong><small>En inglés: SLA</small></div><b>+</b></summary><p>Compromiso de atención comunicado al cliente. Define tiempos de respuesta, diagnóstico o solución según prioridad. No significa que todos los equipos se reparen en el mismo tiempo: una autorización o un repuesto pueden detener el reloj operativo.</p></details>
+        <details><summary><span>QA</span><div><strong>Aseguramiento de Calidad</strong><small>Quality Assurance</small></div><b>+</b></summary><p>Verificación realizada después de la intervención. Su objetivo es confirmar que el síntoma original desapareció, que el equipo permanece estable y que no se introdujeron nuevas fallas. Cuando sea posible, la ejecuta una persona diferente al técnico que reparó.</p></details>
+        <details><summary><span>N1–N3</span><div><strong>Niveles de soporte</strong><small>Escalamiento por complejidad</small></div><b>+</b></summary><p><strong>N1</strong> recibe, registra y resuelve casos básicos; <strong>N2</strong> realiza diagnóstico especializado e intervención; <strong>N3</strong> atiende fallas avanzadas, de fabricante, electrónica o recuperación especializada. Escalar no es “pasar el problema”: es asignarlo al nivel competente.</p></details>
+        <details><summary><span>ESD</span><div><strong>Descarga Electrostática</strong><small>Electrostatic Discharge</small></div><b>+</b></summary><p>Transferencia repentina de electricidad estática que puede dañar componentes aunque la persona no sienta la descarga. Se controla con pulsera, tapete y área antiestática, manipulación por bordes y equipo desenergizado.</p></details>
+        <details><summary><span>SMART</span><div><strong>Monitoreo del almacenamiento</strong><small>Self-Monitoring, Analysis and Reporting Technology</small></div><b>+</b></summary><p>Sistema incorporado en muchos discos HDD y SSD que registra indicadores de salud, errores y desgaste. Una alerta SMART orienta el diagnóstico, pero debe interpretarse junto con pruebas, respaldo y comportamiento real.</p></details>
+        <details><summary><span>BIOS/UEFI</span><div><strong>Firmware de inicio</strong><small>Configuración básica del equipo</small></div><b>+</b></summary><p>Programa integrado en la tarjeta principal que inicia y comprueba el hardware antes de cargar el sistema operativo. Permite revisar componentes detectados, orden de arranque, fecha, seguridad y algunas condiciones de energía.</p></details>
+        <details><summary><span>CPU/RAM</span><div><strong>Procesador y memoria de trabajo</strong><small>Ejecución y datos temporales</small></div><b>+</b></summary><p>La <strong>CPU</strong> ejecuta instrucciones y cálculos. La <strong>RAM</strong> mantiene temporalmente los datos que usan el sistema y las aplicaciones. Una falla de RAM puede causar bloqueos, reinicios o errores aparentemente aleatorios.</p></details>
+        <details><summary><span>HDD/SSD</span><div><strong>Unidades de almacenamiento</strong><small>Disco mecánico y unidad de estado sólido</small></div><b>+</b></summary><p>El <strong>HDD</strong> almacena datos en platos magnéticos; el <strong>SSD</strong> utiliza memoria electrónica y suele ser más rápido. Ambos pueden fallar. Antes de pruebas intensivas o migraciones se debe evaluar el riesgo y confirmar respaldo.</p></details>
+        <details><summary><span>Backup</span><div><strong>Copia de seguridad</strong><small>Respaldo recuperable</small></div><b>+</b></summary><p>Copia independiente de la información que permite recuperarla si el medio original falla o debe borrarse. No basta con decir “tengo copia”: conviene confirmar fecha, ubicación y posibilidad real de restauración.</p></details>
+        <details><summary><span>Causa raíz</span><div><strong>Origen comprobado del problema</strong><small>No confundir con el síntoma</small></div><b>+</b></summary><p>El síntoma es lo que se observa —“se apaga”—; la causa raíz explica por qué sucede —“protección térmica por disipador obstruido”—. Una reparación profesional actúa sobre la causa y luego verifica que el síntoma no reaparezca.</p></details>
+        <details><summary><span>Trazabilidad</span><div><strong>Capacidad de reconstruir la historia</strong><small>Quién, qué, cuándo y con qué autorización</small></div><b>+</b></summary><p>Permite seguir el equipo desde que ingresa hasta que sale. Existe trazabilidad cuando cada cambio tiene fecha, responsable, evidencia y relación con la orden. Protege al cliente, al técnico y al taller.</p></details>
+        <details><summary><span>P1–P4</span><div><strong>Niveles de prioridad</strong><small>Impacto y urgencia del servicio</small></div><b>+</b></summary><p><strong>P1</strong> es crítica y detiene la operación; <strong>P2</strong> es alta y afecta un servicio principal; <strong>P3</strong> es media y permite continuar parcialmente; <strong>P4</strong> es baja o programable. La prioridad no mide qué cliente “importa más”, sino el impacto y la urgencia comprobables.</p></details>
+      </div>
+    </section>
+
+    <section class="section game-section" id="reto">
+      <div class="section-heading light">
+        <div><p class="kicker">Aprender tomando decisiones</p><h2>Reto interactivo: Misión Taller 360</h2></div>
+        <p>Asuma el papel de responsable del taller. Resolverá situaciones reales y recibirá retroalimentación inmediata sobre seguridad, trazabilidad y servicio.</p>
+      </div>
+      <div class="game-shell">
+        <div class="game-topbar">
+          <div><span>Nivel</span><strong id="game-level">1 / 6</strong></div>
+          <div class="game-progress" aria-label="Progreso del juego"><i id="game-progress-bar"></i></div>
+          <div><span>Puntuación</span><strong id="game-score">0</strong></div>
+          <div><span>Racha</span><strong id="game-streak">0</strong></div>
+        </div>
+        <div class="game-stage">
+          <aside class="mission-brief">
+            <span class="mission-tag" id="mission-tag">Recepción</span>
+            <p>Situación del taller</p>
+            <h3 id="mission-title">Preparando la misión…</h3>
+            <div class="mission-clues"><span>Objetivo</span><p id="mission-objective">Seleccione la actuación profesional más adecuada.</p></div>
+            <div class="score-guide"><span><b>+100</b> decisión correcta</span><span><b>+25</b> bono por racha</span></div>
+          </aside>
+          <div class="mission-play">
+            <p class="mission-story" id="mission-story"></p>
+            <div class="mission-options" id="mission-options" role="group" aria-label="Opciones de respuesta"></div>
+            <div class="mission-feedback" id="mission-feedback" aria-live="polite" hidden>
+              <strong id="feedback-title"></strong>
+              <p id="feedback-copy"></p>
+              <button type="button" class="button primary" id="next-mission">Siguiente misión →</button>
+            </div>
+          </div>
+        </div>
+        <div class="game-result" id="game-result" hidden>
+          <span class="result-medal" id="result-medal">★</span>
+          <p>Misión completada</p>
+          <h3 id="result-title">¡Buen trabajo!</h3>
+          <strong id="result-score">0 puntos</strong>
+          <p id="result-message"></p>
+          <button type="button" class="button primary" id="restart-game">Jugar de nuevo</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section cases-section">
+      <div class="section-heading light"><div><p class="kicker">Aprender del riesgo</p><h2>Tres casos que el formato debe prevenir</h2></div><p>Los controles existen porque un dato omitido en recepción puede convertirse en un reclamo costoso.</p></div>
+      <div class="case-grid">
+        <article><span>Accesorios</span><h3>“Yo entregué el cargador”</h3><p><b>Falla:</b> no se inventarió el ingreso. <b>Control:</b> registrar presencia, marca, serial, estado y firma frente al cliente.</p></article>
+        <article><span>Información</span><h3>Formateo sin autorización</h3><p><b>Falla:</b> se confundió diagnóstico con permiso para borrar. <b>Control:</b> respaldo declarado y autorización específica y verificable.</p></article>
+        <article><span>Prioridad</span><h3>Un servidor P1 esperando</h3><p><b>Falla:</b> no se etiquetó ni escaló. <b>Control:</b> bandera visible, aviso inmediato y ubicación por prioridad.</p></article>
+      </div>
+    </section>
+
+    <section class="section order-section" id="orden">
+      <div class="section-heading">
+        <div><p class="kicker">Formato digital</p><h2>Genere una orden de recepción</h2></div>
+        <p>Complete los datos esenciales e imprima o guarde como PDF. Para el ciclo técnico completo use también la orden descargable de tres páginas.</p>
+      </div>
+      <form class="service-order" id="service-order">
+        <div class="order-head"><div><span>Ruta Técnica</span><h3>Orden de recepción</h3><p>Ingreso, evidencia y compromiso inicial</p></div><label>N. de orden<input id="order-number" name="numero" value="TS-001"></label></div>
+        <fieldset><legend><span>01</span> Cliente y recepción</legend><div class="form-grid three"><label>Fecha y hora<input type="datetime-local" id="received-at" name="fecha"></label><label>Cliente / razón social<input name="cliente" autocomplete="name"></label><label>C.C. / NIT<input name="documento"></label><label>Teléfono<input name="telefono" autocomplete="tel"></label><label>Correo<input type="email" name="correo" autocomplete="email"></label><label>Recibido por<input name="recibido_por"></label></div></fieldset>
+        <fieldset><legend><span>02</span> Equipo e inventario</legend><div class="form-grid three"><label>Tipo de equipo<select name="tipo"><option>Portátil</option><option>Desktop / Torre</option><option>All-in-One</option><option>Servidor</option><option>Otro</option></select></label><label>Marca y modelo<input name="modelo"></label><label>Número de serie<input name="serial"></label></div><label class="full-label">Accesorios recibidos<textarea name="accesorios" rows="2" placeholder="Cantidad, marca, serial y estado. Si no se recibe cargador, indíquelo expresamente."></textarea></label></fieldset>
+        <fieldset><legend><span>03</span> Estado y solicitud</legend><label class="full-label">Estado físico y prueba de encendido<textarea name="estado" rows="2" placeholder="Daños visibles, sellos, tornillos, humedad; indicar si enciende, da video o no fue probado."></textarea></label><label class="full-label">Falla o necesidad reportada<textarea name="sintoma" rows="3" placeholder="Registre las palabras del cliente, frecuencia, mensajes y cambios recientes."></textarea></label><div class="form-grid two"><label>Tipo de solicitud<select name="solicitud"><option>Incidente</option><option>Requerimiento</option><option>Mantenimiento preventivo</option><option>Garantía</option></select></label><label>Prioridad<select name="prioridad" id="order-priority"><option value="P1">P1 - Crítica</option><option value="P2">P2 - Alta</option><option value="P3" selected>P3 - Media</option><option value="P4">P4 - Baja</option></select></label></div></fieldset>
+        <div class="consent"><input type="checkbox" id="consent"><label for="consent">El cliente confirma el inventario y el estado visible, declara haber respaldado sus datos o acepta el riesgo inherente, y comprende que cualquier intervención adicional requiere autorización verificable.</label></div>
+        <div class="signature-row"><label>Nombre y firma del cliente<span></span></label><label>Nombre y firma de quien recibe<span></span></label></div>
+        <div class="order-actions"><button type="button" class="button secondary dark" id="clear-order">Limpiar</button><button type="button" class="button primary" id="print-order">Imprimir / Guardar PDF</button></div>
+      </form>
+    </section>
+
+    <section class="section technician-section" id="orden-tecnica">
+      <div class="section-heading">
+        <div><p class="kicker">Uso interno del taller</p><h2>Orden técnica de diagnóstico, intervención y Aseguramiento de Calidad (QA)</h2></div>
+        <p>Este formato complementa la recepción del cliente. El técnico puede diligenciarlo durante el trabajo, conservar un borrador local e imprimirlo como expediente.</p>
+      </div>
+      <form class="service-order technical-order" id="technical-order">
+        <div class="order-head tech-head"><div><span>Taller · Documento interno</span><h3>Orden técnica de trabajo</h3><p>Diagnóstico, autorización, bitácora y verificación</p></div><label>N. de orden<input id="tech-order-number" name="numero_orden" value="TS-001"></label></div>
+        <fieldset><legend><span>01</span> Asignación y control</legend><div class="form-grid four"><label>Técnico asignado<input name="tecnico"></label><label>Fecha de inicio<input type="datetime-local" name="inicio"></label><label>Prioridad<select name="prioridad"><option>P1 - Crítica</option><option>P2 - Alta</option><option selected>P3 - Media</option><option>P4 - Baja</option></select></label><label>Estado<select name="estado"><option>En diagnóstico</option><option>Esperando aprobación</option><option>En reparación</option><option>Control de calidad</option><option>Listo para entrega</option></select></label></div><label class="full-label">Configuración inicial identificada<textarea name="linea_base" rows="2" placeholder="CPU, RAM, almacenamiento, batería/fuente, firmware, sistema y periféricos relevantes."></textarea></label></fieldset>
+        <fieldset><legend><span>02</span> Diagnóstico técnico</legend><div class="diagnostic-grid"><label>Prueba realizada: energía / batería<input name="prueba_energia" placeholder="Resultado obtenido"></label><label>Prueba realizada: video / periféricos<input name="prueba_video" placeholder="Resultado obtenido"></label><label>Prueba realizada: RAM / almacenamiento / SMART<input name="prueba_memoria" placeholder="Resultado obtenido"></label><label>Prueba realizada: temperatura / estabilidad<input name="prueba_estabilidad" placeholder="Resultado obtenido"></label><label>Prueba realizada: sistema / controladores / red<input name="prueba_sistema" placeholder="Resultado obtenido"></label><label>Otras pruebas realizadas<input name="otras_pruebas" placeholder="Herramienta, resultado obtenido y criterio"></label></div><label class="full-label">Hallazgos y causa raíz<textarea name="causa_raiz" rows="3" placeholder="Relacione el síntoma con las pruebas realizadas, los resultados obtenidos, el hallazgo y la causa sustentada."></textarea></label><label class="full-label">Riesgos, limitaciones y acciones no recomendadas<textarea name="riesgos" rows="2"></textarea></label></fieldset>
+        <fieldset><legend><span>03</span> Propuesta y autorización</legend><label class="full-label">Solución propuesta y alternativa<textarea name="propuesta" rows="3" placeholder="Tareas, repuestos, cantidades, referencias, garantía, tiempo y alternativa posible."></textarea></label><div class="form-grid four"><label>Mano de obra<input name="mano_obra"></label><label>Repuestos<input name="repuestos_valor"></label><label>Total<input name="total"></label><label>Vigencia<input name="vigencia"></label></div><div class="form-grid two"><label>Decisión del cliente<select name="decision"><option>Pendiente</option><option>Aprobado</option><option>Rechazado</option><option>Aprobación parcial</option></select></label><label>Fecha, canal y evidencia<input name="evidencia_autorizacion"></label></div><label class="full-label">Alcance expresamente autorizado<textarea name="alcance_autorizado" rows="2"></textarea></label></fieldset>
+        <fieldset><legend><span>04</span> Bitácora y repuestos</legend><div class="worklog"><div class="worklog-head"><span>Fecha/hora</span><span>Acción ejecutada</span><span>Resultado</span></div><label><input name="log_fecha_1"><textarea name="log_accion_1" rows="2"></textarea><textarea name="log_resultado_1" rows="2"></textarea></label><label><input name="log_fecha_2"><textarea name="log_accion_2" rows="2"></textarea><textarea name="log_resultado_2" rows="2"></textarea></label><label><input name="log_fecha_3"><textarea name="log_accion_3" rows="2"></textarea><textarea name="log_resultado_3" rows="2"></textarea></label></div><label class="full-label">Componentes instalados o retirados<textarea name="componentes" rows="2" placeholder="Descripción, marca, referencia, serial, procedencia y garantía."></textarea></label><label class="full-label">Acciones sobre datos, software y cambios de alcance<textarea name="acciones_datos" rows="2"></textarea></label></fieldset>
+        <fieldset><legend><span>05</span> Verificación del taller</legend><div class="qa-web-grid"><label><input type="checkbox" name="qa_sintoma"> Síntoma original no se reproduce</label><label><input type="checkbox" name="qa_energia"> Energía, carga y batería</label><label><input type="checkbox" name="qa_video"> Video, audio y periféricos</label><label><input type="checkbox" name="qa_ram"> RAM y almacenamiento</label><label><input type="checkbox" name="qa_temperatura"> Temperatura y estabilidad</label><label><input type="checkbox" name="qa_red"> Red y conectividad</label><label><input type="checkbox" name="qa_puertos"> Puertos y dispositivos</label><label><input type="checkbox" name="qa_sistema"> Sistema y controladores</label><label><input type="checkbox" name="qa_seguridad"> Seguridad y actualizaciones</label><label><input type="checkbox" name="qa_limpieza"> Armado y limpieza final</label></div><label class="full-label">Resultados medidos, tiempo de estabilidad y pendientes<textarea name="resultado_qa" rows="3"></textarea></label><div class="form-grid three"><label>Decisión QA<select name="decision_qa"><option>Aprobado para entrega</option><option>Devuelto a retrabajo</option><option>Aprobado con limitación</option></select></label><label>Responsable QA<input name="responsable_qa"></label><label>Fecha de verificación<input type="datetime-local" name="fecha_qa"></label></div></fieldset>
+        <fieldset><legend><span>06</span> Recomendación y firmas</legend><label class="full-label">Recomendaciones, garantía, limitaciones y mantenimiento próximo<textarea name="recomendaciones" rows="3"></textarea></label><div class="signature-row"><label>Nombre y firma del técnico<span></span></label><label>Nombre y firma del verificador QA<span></span></label></div></fieldset>
+        <p class="draft-status" id="tech-draft-status">Borrador local disponible en este dispositivo.</p>
+        <div class="order-actions"><button type="button" class="button secondary dark" id="clear-tech-order">Limpiar orden técnica</button><button type="button" class="button primary" id="print-tech-order">Imprimir / Guardar PDF</button></div>
+      </form>
+    </section>
+
+    <section class="section faq-section">
+      <div class="section-heading"><div><p class="kicker">Consulta rápida</p><h2>Preguntas frecuentes</h2></div></div>
+      <div class="faq-list">
+        <details><summary>¿Diagnóstico y reparación son la misma autorización?<span>+</span></summary><p>No. Recibir el equipo y autorizar pruebas de diagnóstico no autoriza automáticamente compras, formateos ni reparaciones. El alcance adicional debe cotizarse y aprobarse.</p></details>
+        <details><summary>¿Qué hacer si el equipo no se puede encender?<span>+</span></summary><p>Registre “no probado” y la razón. Documente el estado externo, accesorios y señales de riesgo. No declare funciones como correctas si no fueron verificadas.</p></details>
+        <details><summary>¿La firma elimina toda responsabilidad por datos?<span>+</span></summary><p>No. El consentimiento informa riesgos, pero el taller debe aplicar controles razonables, limitar el acceso, respetar el alcance y no ejecutar acciones destructivas sin autorización.</p></details>
+        <details><summary>¿Cuándo se debe escalar un ticket?<span>+</span></summary><p>Cuando supera la capacidad técnica, las herramientas o el tiempo objetivo del nivel actual; también ante riesgos de seguridad, recuperación avanzada, garantía o impacto crítico.</p></details>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="brand footer-brand"><span class="brand-mark">R360</span><span><strong>Ruta Técnica 360</strong><small>Del ingreso al cierre verificado</small></span></div>
+    <p>Herramienta educativa para talleres de mantenimiento y mesas de servicio.<br><strong>Contenido generado por el Instructor: José Alexander Bermudez</strong></p>
+    <div><a href="#inicio">Volver arriba ↑</a><span id="current-year"></span></div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
